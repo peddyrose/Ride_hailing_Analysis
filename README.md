@@ -2,7 +2,7 @@
 
 An analysis of 100,000 ride-hailing trips covering trips, drivers, riders, zones and revenue, using SQL for aggregation and ranking and Power BI for an interactive dashboard. The goal is to surface patterns that support decisions on fleet allocation, pricing and driver performance.
 
-![Dashboard overview](images/dashboard.png)
+<img width="868" height="496" alt="image" src="Ride hailing.png" />
 
 ## Headline Metrics
 
@@ -26,7 +26,7 @@ The dashboard contains:
 - Trips by day of month
 - A hover tooltip that shows zone cancellation rate, zone trips, zone revenue and trip status by car type
 
-![Zone tooltip](images/dashboard_tooltip.png)
+<img width="868" height="496" alt="image" src="Ride hailing tootip.png" />
 
 ## Key Findings
 
@@ -94,5 +94,4 @@ Adjust the folders above to match what you commit.
 ## Author
 
 **Babatunde Fathia Oyindamola**
-Data Analyst | SQL, Power BI
-Portfolio: [datascienceportfol.io/bfathia333](https://www.datascienceportfol.io/bfathia333)
+Data Analyst | SQL, Power BI, Python
